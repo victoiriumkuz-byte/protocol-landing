@@ -39,7 +39,7 @@ a{color:inherit;text-decoration:none;}
 .nav-logo span{color:var(--accent);}
 .nav-cta{font-family:var(--mono);font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--white);background:var(--accent);padding:9px 16px;border:1px solid var(--accent);transition:.2s;}
 .nav-cta:hover{background:var(--accent-deep);border-color:var(--accent-deep);}
-@media(max-width:620px){.nav-tag{display:none;}}
+@media(max-width:620px){.nav-tag{display:none;}.nav-cta{display:none;}}
 
 /* HERO */
 .hero{padding:138px 0 64px;}
@@ -245,6 +245,8 @@ footer .fm{font-family:var(--mono);font-size:9px;letter-spacing:.12em;text-trans
   .wrap{padding:0 20px;}
   section{padding:46px 0;}
   .hero{padding:112px 0 44px;}
+  .hero-actions{flex-wrap:nowrap;}
+  .hero-actions .btn{flex:1;justify-content:center;padding:14px 10px;font-size:11px;letter-spacing:.03em;white-space:nowrap;}
   .tcar{padding:0 20px 16px;margin:0 -20px;}
   .stack-list{padding:30px 24px;}
   .stack-price{padding:32px 24px;}
@@ -253,8 +255,8 @@ footer .fm{font-family:var(--mono);font-size:9px;letter-spacing:.12em;text-trans
 /* REVEAL */
 .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease;}
 .reveal.in{opacity:1;transform:none;}
-.hero .eyebrow,.hero h1,.hero-sub,.hero-actions,.hero-stats{opacity:0;animation:rise .8s ease forwards;}
-.hero h1{animation-delay:.08s;}.hero-sub{animation-delay:.18s;}.hero-actions{animation-delay:.28s;}.hero-stats{animation-delay:.38s;}
+.hero .eyebrow,.hero h1,.hero-sub,.hero-actions{opacity:0;animation:rise .8s ease forwards;}
+.hero h1{animation-delay:.08s;}.hero-sub{animation-delay:.18s;}.hero-actions{animation-delay:.28s;}
 @keyframes rise{from{opacity:0;transform:translateY(20px);}to{opacity:1;transform:none;}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;}.reveal{opacity:1;transform:none;}}
 </style>
@@ -274,14 +276,8 @@ footer .fm{font-family:var(--mono);font-size:9px;letter-spacing:.12em;text-trans
     <h1>Це середовище.<br>Не просто контент.</h1>
     <p class="hero-sub">Закритий простір, де ми вчимось заробляти, інвестувати та рости — фізично і психологічно.</p>
     <div class="hero-actions">
-      <a class="btn btn-primary" href="https://t.me/liquidhunt1_Bot" target="_blank" rel="noopener">Приєднатись за 888 грн &rarr;</a>
+      <a class="btn btn-primary" href="https://t.me/liquidhunt1_Bot" target="_blank" rel="noopener">Приєднатись &rarr;</a>
       <a class="btn btn-ghost" href="#infra">Що всередині &darr;</a>
-    </div>
-    <div class="hero-stats">
-      <div class="hstat"><div class="n">2</div><div class="l">Курси</div></div>
-      <div class="hstat"><div class="n">51</div><div class="l">Модулів</div></div>
-      <div class="hstat"><div class="n">8</div><div class="l">Інструментів</div></div>
-      <div class="hstat"><div class="n">&infin;</div><div class="l">Notion-база</div></div>
     </div>
   </div>
 </header>
@@ -491,13 +487,13 @@ footer .fm{font-family:var(--mono);font-size:9px;letter-spacing:.12em;text-trans
     <div class="stack reveal">
       <div class="stack-list">
         <h3>Якби купувати окремо</h3>
-        <div class="row"><span class="it">Курс «Фондовий ринок»</span><span class="pr">~$250</span></div>
-        <div class="row"><span class="it">Курс «Криптовалюта»</span><span class="pr">~$250</span></div>
-        <div class="row"><span class="it">Аналізатор акцій (доступ)</span><span class="pr">~$300</span></div>
+        <div class="row"><span class="it">Курс «Фондовий ринок»</span><span class="pr">~$350</span></div>
+        <div class="row"><span class="it">Курс «Криптовалюта»</span><span class="pr">~$350</span></div>
+        <div class="row"><span class="it">Аналізатор акцій (доступ)</span><span class="pr">~$200</span></div>
         <div class="row"><span class="it">Тест сильних сторін (аналог Gallup)</span><span class="pr">~$50</span></div>
         <div class="row"><span class="it">Риск-профіль, словник, тести</span><span class="pr">~$150</span></div>
         <div class="row"><span class="it">Ефіри із запрошеними експертами</span><span class="pr">~$400</span></div>
-        <div class="row"><span class="it">Notion-база знань і розбори</span><span class="pr">~$600</span></div>
+        <div class="row"><span class="it">Notion-база знань і розбори</span><span class="pr">~$500</span></div>
         <div class="total"><span class="it">Разом</span><span class="pr">~$2000</span></div>
       </div>
       <div class="stack-price">
@@ -510,42 +506,6 @@ footer .fm{font-family:var(--mono);font-size:9px;letter-spacing:.12em;text-trans
   </div>
 </section>
 
-<!-- LIVE FEED -->
-<section id="feed">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="eyebrow">Жива аналітика</span>
-      <h2>Так виглядають розбори всередині</h2>
-      <p>Не сухі сигнали, а логіка рішень: чому купую, що тримаю, де фіксую прибуток.</p>
-    </div>
-    <div class="feed reveal">
-      <div class="fpost">
-        <div class="fhead"><div class="favatar">P</div><div class="fname">PROTOCOL</div><div class="fdate">28.05</div></div>
-        <div class="fticker">META &middot; NASDAQ</div>
-        <div class="ftext"><b>Цукерберг почав монетизувати Facebook та Instagram</b> — платні підписки за майже нульової собівартості. Meta просто друкуватиме прибуток з мільярдної аудиторії&hellip;</div>
-        <div class="flock">&#128274; повний розбір — у спільноті</div>
-      </div>
-      <div class="fpost">
-        <div class="fhead"><div class="favatar">P</div><div class="fname">PROTOCOL</div><div class="fdate">21.05</div></div>
-        <div class="fticker">NVDA &middot; NASDAQ</div>
-        <div class="ftext"><b>Бізнес летить у космос.</b> Прогноз $91 млрд на квартал — вище очікувань, викуп акцій на $80 млрд. Чому ж немає вибухового зростання, якщо все так добре?&hellip;</div>
-        <div class="flock">&#128274; повний розбір — у спільноті</div>
-      </div>
-      <div class="fpost">
-        <div class="fhead"><div class="favatar">P</div><div class="fname">PROTOCOL</div><div class="fdate">19.05</div></div>
-        <div class="fticker">SKM &middot; NYSE</div>
-        <div class="ftext"><b>Захищений телеком + експозиція до IPO Anthropic.</b> Ще у 2023 SK Telecom інвестувала $100 млн у творців Claude. Як зайти в історію до того, як туди прийде натовп&hellip;</div>
-        <div class="flock">&#128274; повний розбір — у спільноті</div>
-      </div>
-      <div class="fpost">
-        <div class="fhead"><div class="favatar">P</div><div class="fname">PROTOCOL</div><div class="fdate">11.05</div></div>
-        <div class="fticker">COMMODITIES &middot; мідь</div>
-        <div class="ftext"><b>Купив мідь.</b> AI-інфраструктура, дата-центри, електромобілі — усе це потребує величезної кількості міді, а нових родовищ майже не з'являється&hellip;</div>
-        <div class="flock">&#128274; повний розбір — у спільноті</div>
-      </div>
-    </div>
-  </div>
-</section>
 
 <!-- MOMENTUM / ROADMAP -->
 <section id="roadmap">
@@ -553,7 +513,7 @@ footer .fm{font-family:var(--mono);font-size:9px;letter-spacing:.12em;text-trans
     <div class="sec-head reveal">
       <span class="eyebrow">Цінність зростає щотижня</span>
       <h2>Робота кипить постійно</h2>
-      <p>PROTOCOL поповнюється матеріалами майже щодня. Заходиш один раз — і отримуєш усе, що з'явиться далі. Ось що вже в розробці.</p>
+      <p>PROTOCOL поповнюється матеріалами майже щодня. Ось що вже в розробці.</p>
     </div>
     <div class="road reveal">
       <div class="rcard"><div class="soon">в розробці</div><h4>Курс по ОВДП</h4><p>Як заробляти на держоблігаціях — навіть на кредитні кошти, не на власні.</p></div>
